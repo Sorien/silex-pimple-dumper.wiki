@@ -1,5 +1,3 @@
-###pimple.json format specification
-
 ```json
 [
     {
