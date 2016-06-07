@@ -25,13 +25,13 @@
     },
 ]
 ```
-| type | value | 
+| type | e.g. value | 
 |---|---|
 |"class"| "Symfony\\Component\\HttpKernel\\HttpKernel" |
 |"container"| |
 |"string"| "en" |
 |"int"| 1 |
-|"closure"| "" |
-|"array"| "" |
-|"bool"| "" |
-|"null"| "" |
+|"closure"| "" (not used) |
+|"array"| "" (not used) |
+|"bool"| true |
+|"null"| "" (not used) |
